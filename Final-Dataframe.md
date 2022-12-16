@@ -13,9 +13,9 @@ By importing table to python , stored that table into Pandas dataframe.
 
 ### Cleaning and Inspecting data
 Shape of the dataframe 
-df.shape() = 11616 x 50 (11619 rows and 50columns.)
+df.shape() = 11616 x 50 (11619 rows and 50columns.),
 total 50 features stored in the final table.
-Checking null values 
+Checking null values,
 df.isnull.sum()
 Removing/dropping null values
 df.dropna(axis=0)
