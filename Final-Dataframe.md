@@ -8,3 +8,14 @@ Stored final table in SQL.
 ### Import table to Python
 To import sql table to python Mariadb Connector is downloaded from [mariadb-connector](https://mariadb.com/downloads/connectors/)
 By importing table to python , stored that table into Pandas dataframe.
+
+![mariadb](https://user-images.githubusercontent.com/85315169/208187118-e7f2fdf9-9638-4c6a-a9ec-e9a9d7976961.JPG)
+
+### Cleaning and Inspecting data
+Shape of the dataframe 
+df.shape() = 11616 x 50 (11619 rows and 50columns.)
+total 50 features stored in the final table.
+Checking null values 
+df.isnull.sum()
+Removing/dropping null values
+df.dropna(axis=0)
