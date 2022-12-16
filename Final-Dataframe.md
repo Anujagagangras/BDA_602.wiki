@@ -19,3 +19,10 @@ Checking null values,
 df.isnull.sum()
 Removing/dropping null values
 df.dropna(axis=0)
+
+### Final Dataframe
+I have changed local_date format to standard pandas datetime format to devide the data into training and testing.
+80% training data = [local_date] <= "12/30/2010"
+20% testing data = [local_date] . "12/30/2010"
+
+Then removed local_date, game_ID, home_team_ID and away_team_ID columns from the dataframe as these are not significant to get the results.
