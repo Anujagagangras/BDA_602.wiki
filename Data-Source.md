@@ -14,5 +14,8 @@ Some important tables used for this project are
 CASE when winner_home_or_away = "H" then 1 (HomeTeamWins) otherwise 0 (AwayTeamWins)
 Response variable is categorical.
 
+Remove irrelevant data
+Game 175986 has the temperature record of 7882 degrees…
+Since there's only one game that has this impossibly high temperature, I removed the game before further analysis.
 
 
